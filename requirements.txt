@@ -1,0 +1,24 @@
+# Core system packages
+numpy==1.26.4
+opencv-python==4.10.0.84
+
+# Optional: MediaPipe for future auto head/foot detection
+mediapipe==0.10.14
+
+# For GUI / headless compatibility
+opencv-contrib-python==4.10.0.84
+Pillow==10.3.0
+
+# For PDF generation / image export
+fpdf==1.7.2
+python-docx==1.1.2
+
+# Optional: Flask web interface (for cloud deployment)
+Flask==3.0.3
+gunicorn==21.2.0
+
+# Optional: To run on Render or servers (no display)
+opencv-python-headless==4.10.0.84
+
+# Environment / utilities
+python-dotenv==1.0.1
